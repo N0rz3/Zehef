@@ -38,6 +38,10 @@ async def parser():
 
             await Cavalier(target).loader()
 
+            print()
+
+            await DarkRadar(target).loader()
+
             print(f"\n\n{GREEN}🎭 Account search {YELLOW}...{WHITE}\n")
 
             await adobe(target)

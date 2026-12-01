@@ -15,6 +15,7 @@
 
 - Check if the email is in a paste ([Pastebin](https://fr.wikipedia.org/wiki/Pastebin.com))
 - Find leaks with [HudsonRock](https://www.hudsonrock.com/)
+- Find infostealer leaks with [Dark Radar](https://darkradar.com/docs/free-api)
 - Checking social media accounts (Instagram, Spotify, Deezer, Adobe, 𝕏 etc...)
 - Generate email combinations
 
